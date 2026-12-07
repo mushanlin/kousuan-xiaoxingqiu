@@ -1,0 +1,5 @@
+Vosk browser speech recognition
+Vosk-browser 0.0.8 by Ciaran O'Reilly, Apache License 2.0.
+Source: https://github.com/ccoreilly/vosk-browser
+Vosk Chinese small model 0.22 by Alpha Cephei, Apache License 2.0.
+Source: https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip
